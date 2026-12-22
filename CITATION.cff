@@ -1,0 +1,64 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the corresponding paper below.
+type: software
+title: slumps
+repository-code: https://github.com/ASSERT-KTH/slumps
+authors:
+- family-names: Cabrera Arteaga
+  given-names: Javier
+- family-names: Malivitsis
+  given-names: Orestis
+- family-names: Vera Pérez
+  given-names: Oscar
+- family-names: Baudry
+  given-names: Benoit
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: conference-paper
+  title: 'CROW: Code Diversification for WebAssembly'
+  authors:
+  - family-names: Cabrera Arteaga
+    given-names: Javier
+  - family-names: Malivitsis
+    given-names: Orestis
+  - family-names: Vera Pérez
+    given-names: Oscar
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2021
+  collection-title: MADWeb, NDSS 2021
+  doi: 10.14722/madweb.2021.23004
+  url: https://arxiv.org/abs/2008.07185
+  identifiers:
+  - type: other
+    value: arXiv:2008.07185
+  repository-code: https://github.com/ASSERT-KTH/slumps/tree/master/crow
+references:
+- type: conference-paper
+  title: Superoptimization of WebAssembly bytecode
+  authors:
+  - family-names: Cabrera Arteaga
+    given-names: Javier
+  - family-names: Donde
+    given-names: Shrinish
+  - family-names: Gu
+    given-names: Jian
+  - family-names: Floros
+    given-names: Orestis
+  - family-names: Satabin
+    given-names: Lucas
+  - family-names: Baudry
+    given-names: Benoit
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2020
+  collection-title: Conference Companion of the 4th International Conference on Art, Science, and Engineering of Programming
+  doi: 10.1145/3397537.3397567
+  url: https://arxiv.org/abs/2002.10213
+  identifiers:
+  - type: other
+    value: arXiv:2002.10213
+  repository-code: https://github.com/ASSERT-KTH/slumps/tree/master/superoptimizer
